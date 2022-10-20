@@ -11,7 +11,7 @@ allprojects {
 }
 
 dependencies {
-    implementation 'com.github.DigitalSmile:hexagon:0.1.2'
+    implementation 'com.github.DigitalSmile:hexagon:{version}'
 }
 ```
 Maven:
@@ -26,12 +26,12 @@ Maven:
 <dependency>
     <groupId>com.github.DigitalSmile</groupId>
     <artifactId>hexagon</artifactId>
-    <version>0.1.2</version>
+    <version>{version}</version>
 </dependency>
 ```
 Use a `HexagonGridBuilder` to create a grid or use `Hexagon` and `Operations` classes directly:
 ```
-var hexagonGrid = new HexagonGrid.HexagonGridBuilder()
+var hexagonGrid = new HexagonGrid.HexagonGridBuilder<>()
                         .shape(new HexagonalShape(5), Orientation.FLAT) // hexagonal shape with radius of 5 hexagons and flat orientation
                         .hexagonWidth(150)                              // width of hexagon in physical units
                         .build();
