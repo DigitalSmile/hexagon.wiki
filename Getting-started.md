@@ -1,4 +1,4 @@
-Add dependency to your project.
+Add dependency to your project. Latest version can be found at the jitpack badge.
 
 Gradle:
 
