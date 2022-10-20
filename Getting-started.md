@@ -1,4 +1,3 @@
-## Getting started
 Add dependency to your project.
 
 Gradle:
